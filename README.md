@@ -29,7 +29,7 @@ Release Date | File | Description
 19970811 | [pk111nwn.zip](bin/pk111nwn.zip) | PainKeep v1.11 Full
 19970811 | [pk111up.zip](bin/pk111up.zip) | PainKeep v1.11 Update
 19970811 | [pk111src.zip](bin/pk111src.zip) | PainKeep v1.11 Source
-19970811 | pkfaq003.txt | PainKeep FAQ v003
+19970811 | [pkfaq003.txt](bin/pkfaq003.txt) | PainKeep FAQ v003
 
 * **Date Format**: YYYYMMDD for easy sorting.
 * **No Link**: indicates that we could not locate a copy of the file yet.
