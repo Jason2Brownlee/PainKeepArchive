@@ -95,6 +95,7 @@ Released as:
 * `pk11src.zip`
 * `pkfaq002.txt`
 * `pk11nown.zip`
+* `pklayout.gif`
 
 Contents of `pk11full.zip`:
 
