@@ -1,2 +1,9 @@
 # File Wishlist
 
+# known
+pksrc.zip
+pk11src.zip
+
+# guesses / alternate filenames
+pk1src.zip
+pk10src.zip
