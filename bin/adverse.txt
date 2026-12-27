@@ -1,0 +1,96 @@
+	////////////////////////////////////////////////////////
+	//	PainKeep 1.0: Bindings and aliases			//
+	//			Weapons and other cool stuff		//
+	//			version 1.0					//
+	//			 	by-others.				//
+	//	Most come from-'The Quake RC Archive' 		//
+	//		http://www.frag.com/scripts			//
+	//	Compiled with minor changes 16JUN97  		//
+	//				by					//
+	//		 	Adverse Yaw					//
+	//		<adversey@cottagesoft.com>			//
+	////////////////////////////////////////////////////////
+
+// My particular settings.  Your mileage may differ.
+pushlatency -250
++mlook
+rate 3000
+topcolor 15
+bottomcolor 15
+skin base1c
+
+// Toggle for cl_nodelta
+alias Compress	"bind PAUSE Compress ; cl_nodelta 0 ; echo Data is 
+compressed"
+alias Compress_	"bind PAUSE _Compress ; cl_nodelta 1 ; echo Data is 
+UNcompressed"
+//Various bindings
+bind CTRL "cw_"
+bind PAUSE "_Compress"
+bind a "afjump1"
+bind b "beartrap"
+bind c "impulse 46" //best close combat weapon
+bind h "can_of_p_and_b"
+bind i "impulse 38" //inventory
+bind q "autosentry"
+bind w "gravitywell"
+bind x "impulse 31" //grapple gun
+
+//Kewl sayings :^)
+bind F7 "say Thanks for holding my stuff. :-)" bind F8 "say I can't believe you took that cheap shot! I was typing.=)" bind F9 "say Ouch! My liver!" bind F10 "say That's gonna leave a mark."
+//Weapon switching aliases
+alias Weapon1 	"impulse 1" // These are set up to go with my other config file for regular quakeworld.  alias Weapon2 	"impulse 2" // Just to keep things simple you could just bind your alias Weapon3 	"impulse 3" // number keys to the impulses.  My number keys are alias Weapon4 	"impulse 4" // bound to the weapon# aliases by the other config.
+alias Weapon5 	"impulse 5"
+alias Weapon6 	"impulse 6"
+alias Weapon7 	"impulse 7"
+alias Weapon8 	"impulse 8"
+
+// Toggle for mouse2 button in PainKeep
+// The airfist alias is great for repeling rockets and attacking at the 
+same time
+alias cw_  "bind mouse2 +sniper2 ; bind CTRL cw_1 ; echo Mouse 2 is now in 
+Sniper Mode "
+alias cw_1 "bind mouse2 +airfist ; bind CTRL cw_  ; echo Mouse 2 is now in 
+Airfist Mode "
+//setup aliases for mouse2
+alias +airfist "impulse 30 ; +attack"
+alias -airfist "-attack ; PreviousWeapon"
+alias +sniper2 "fov 75 ; wait ; sensitivity 6.00000 ; fov 60 ; wait ; 
+sensitivity 3.00000 ; fov 45 ;  crosshair 1 ;  gamma 0.60 "
+alias -sniper2 "fov 60 ; wait ; sensitivity 6.00000 ; fov 75 ; wait ; fov 
+90 ; crosshair 0 ; sensitivity 7.50000 ; normal_gamma "
+alias normal_gamma "gamma 1.0"
+
+// Use the cool weapons in PK
+//    PreviousWeapon is a change from the QuickRocket alias on The Quake RC 
+Archive.
+//    In PainKeep, impulse 69 does what the PreviousWeapon alias used to 
+do, but it does it
+//    a lot faster, as it's in code. :-)
+
+alias gravitywell "impulse 33 ; +attack ; wait ; -attack ; PreviousWeapon"
+alias beartrap	"impulse 34 ; +attack ; wait ; -attack ; PreviousWeapon"
+alias autosentry	 "impulse 35 ; +attack ; wait ; -attack ; PreviousWeapon"
+alias can_of_p_and_b "impulse 36 ; +attack ; wait ; -attack ; 
+PreviousWeapon"
+alias PreviousWeapon "impulse 69"// Quick fire rocket and grenade
+//// Switch to rocket/grenade launcher and shoot
+alias +QuickRocket "impulse 7 ; +attack"
+alias +QuickGrenade "impulse 6 ; +attack"
+
+//// Stop shooting and switch back to previous weapon
+alias -QuickRocket "PreviousWeapon ; -attack"
+alias -QuickGrenade "PreviousWeapon ; -attack"
+
+
+
+//Airfist jump alias
+alias afjump "+jump ; impulse 30 ; +attack ; wait ; -attack  ; -jump ; 
+PreviousWeapon"
+alias ld "cl_pitchspeed 9999 ; +lookdown ; wait"
+alias unld "cl_pitchspeed 150 ; -lookdown ; centerview"
+alias afjump1 "ld ; afjump ; unld"
+
+
+
+

@@ -33,6 +33,7 @@ Release Date | File | Description
 19970602 | pk11src.zip | PainKeep v1.1 Source
 19970602 | [pkfaq002.txt](bin/pkfaq002.txt) | PainKeep FAQ v002
 19970602 | [pklayout.gif](bin/pklayout.gif) | PainKeep Vote Hub Diagram
+19970602 | [adverse.txt](bin/adverse.txt) | PainKeep aliases
 19970811 | [pk111nwn.zip](bin/pk111nwn.zip) | PainKeep v1.11 Full
 19970811 | [pk111up.zip](bin/pk111up.zip) | PainKeep v1.11 Update
 19970811 | [pk111src.zip](bin/pk111src.zip) | PainKeep v1.11 Source

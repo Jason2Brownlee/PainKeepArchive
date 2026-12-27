@@ -96,6 +96,7 @@ Released as:
 * `pkfaq002.txt`
 * `pk11nown.zip`
 * `pklayout.gif`
+* `adverse.txt`
 
 Contents of `pk11full.zip`:
 
