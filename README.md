@@ -25,6 +25,10 @@ Release Date | File | Description
 19970529 | [pkdemos.zip](bin/pkdemos.zip) | PainKeep Deathmatch Demos
 19970529 | [lostdemo.zip](bin/lostdemo.zip) | PainKeep "Lost" Demos
 19970529 | [aliases.txt](bin/aliases.txt) | PainKeep aliases
+19970529 | [pkn1-5.zip](bin/pkn1-5.zip) | PainKeep Additional Levels 1-5
+19970529 | [pkn6-10.zip](bin/pkn6-10.zip) | PainKeep Additional Levels 6-10
+19970529 | [pkn11-15.zip](bin/pkn11-15.zip) | PainKeep Additional Levels 11-15
+19970529 | [pkn16-20.zip](bin/pkn16-20.zip) | PainKeep Additional Levels 16-20
 19970529 | [pktex.zip](bin/pktex.zip) | PainKeep Texture WAD
 19970529 | [element.zip](bin/element.zip) | PainKeep Mapping Documentation
 19970602 | [pk11full.zip](bin/pk11full.zip)<br>[pk11read.txt](bin/pk11read.txt)  | PainKeep v1.1 Full With Installer
