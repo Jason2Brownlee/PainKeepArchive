@@ -20,6 +20,7 @@ Released as:
 * `lostdemo.zip`
 * `aliases.txt`
 * `pktex.zip`
+* `element.zip`
 
 Contents of `pk10.zip`:
 
@@ -65,6 +66,12 @@ Contents of `pktex.zip`:
 
 ```text
 -rw-rw-r--  0 0      0      772948 31 May  1997 painkeep.wad
+```
+
+Contents of `element.zip`:
+
+```text
+-rw-rw-r--  0 0      0       12163  4 May  1997 element.doc
 ```
 
 ## v1.1
