@@ -15,6 +15,7 @@ Released as:
 * `pk10.zip`
 * `pksrc.zip`
 * `pkqwb1.zip`
+* `pkfaq001.txt`
 
 Contents of `pk10.zip`:
 
@@ -47,18 +48,20 @@ Released as:
 
 * `pk11full.zip`
 * `pk11read.txt`
-* `pk11-01.zip`
-* `pk11-02.zip`
-* `pk11-03.zip`
-* `pk11-04.zip`
-* `pk11-05.zip`
-* `pk11-06.zip`
-* `pk11-07.zip`
-* `pk11-08.zip`
-* `pk11-09.zip`
-* `pk11-10.zip`
-* `pk11-11.zip`
+* Multipart
+  * `pk11-01.zip`
+  * `pk11-02.zip`
+  * `pk11-03.zip`
+  * `pk11-04.zip`
+  * `pk11-05.zip`
+  * `pk11-06.zip`
+  * `pk11-07.zip`
+  * `pk11-08.zip`
+  * `pk11-09.zip`
+  * `pk11-10.zip`
+  * `pk11-11.zip`
 * `pk11src.zip`
+* `pkfaq002.txt`
 
 Contents of `pk11full.zip`:
 
@@ -104,6 +107,7 @@ Released as:
 * `pk111nwn.zip`
 * `pk111up.zip`
 * `pk111src.zip`
+* `pkfaq003.txt` (aka * `pkfaq.txt`)
 
 Contents of `pk111nwn.zip`:
 

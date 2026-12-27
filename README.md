@@ -25,7 +25,7 @@ Release Date | File | Description
 19970602 | [pk11full.zip](bin/pk11full.zip)<br>[pk11read.txt](bin/pk11read.txt)  | PainKeep v1.1 Full
 19970602 | [pk11-01.zip](bin/pk11-01.zip)<br>[pk11-02.zip](bin/pk11-02.zip)<br>[pk11-03.zip](bin/pk11-03.zip)<br>[pk11-04.zip](bin/pk11-04.zip)<br>[pk11-05.zip](bin/pk11-05.zip)<br>[pk11-06.zip](bin/pk11-06.zip)<br>[pk11-07.zip](bin/pk11-07.zip)<br>[pk11-08.zip](bin/pk11-08.zip)<br>[pk11-09.zip](bin/pk11-09.zip)<br>[pk11-10.zip](bin/pk11-10.zip)<br>[pk11-11.zip](bin/pk11-11.zip)  | PainKeep v1.1 Split
 19970602 | pk11src.zip | PainKeep v1.1 Source
-19970602 | pkfaq002.txt | PainKeep FAQ v002
+19970602 | [pkfaq002.txt](bin/pkfaq002.txt) | PainKeep FAQ v002
 19970811 | [pk111nwn.zip](bin/pk111nwn.zip) | PainKeep v1.11 Full
 19970811 | [pk111up.zip](bin/pk111up.zip) | PainKeep v1.11 Update
 19970811 | [pk111src.zip](bin/pk111src.zip) | PainKeep v1.11 Source
