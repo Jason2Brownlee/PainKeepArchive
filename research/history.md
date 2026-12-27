@@ -17,6 +17,7 @@ Released as:
 * `pkqwb1.zip`
 * `pkfaq001.txt`
 * `pkdemos.zip`
+* `lostdemo.zip`
 
 Contents of `pk10.zip`:
 
@@ -49,6 +50,13 @@ Contents of `pkdemos.zip`:
 -rw-rw-r--  0 0      0      280786 26 May  1997 cut03.dem
 -rw-rw-r--  0 0      0      707403 25 May  1997 cut01.dem
 -rw-rw-r--  0 0      0      492310 26 May  1997 cut02.dem
+```
+
+Contents of `lostdemo.zip`:
+
+```text
+-rw-rw-r--  0 0      0      258940 28 May  1997 pkdemo9.dem
+-rw-rw-r--  0 0      0       73246 28 May  1997 pkdemoa.dem
 ```
 
 ## v1.1
