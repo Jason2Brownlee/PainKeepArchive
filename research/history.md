@@ -135,6 +135,22 @@ Contents of `pk11full.zip`:
 -rw-rw-r--  0 0      0          47  1 Jul  1997 SETUP.LID
 ```
 
+Contents of `pk11nown.zip`:
+
+```text
+drwxrwxr-x  0 0      0           0 25 Jul  1997 MAPS/
+-rw-rw-r--  0 0      0       18418  1 Jul  1997 README.TXT
+-rw-rw-r--  0 0      0        1849  1 Jul  1997 IMPULSES.TXT
+-rw-rw-r--  0 0      0        1078  1 Jul  1997 PK.ICO
+-rw-rw-r--  0 0      0        5562  1 Jul  1997 PKFAQ.TXT
+-rw-rw-r--  0 0      0        2856  1 Jul  1997 PKQW.TXT
+-rw-rw-r--  0 0      0         343  1 Jul  1997 SERVER.CFG
+-r--r--r--  0 0      0        2038 20 Jul  1997 CONFIG.CFG
+-rw-rw-r--  0 0      0      583044  1 Jul  1997 PROGS.DAT
+-rw-rw-r--  0 0      0      363076  1 Jul  1997 QWPROGS.DAT
+-rw-rw-r--  0 0      0    30184356  1 Jul  1997 PAK0.PAK
+```
+
 ## v1.11
 
 Released as:

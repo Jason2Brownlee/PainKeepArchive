@@ -19,6 +19,3 @@ http://www.planetquake.com/skins/painkeep/pkqwb1.zip
 # pkfaq001.txt
 http://www.deltix.com/evolve/files/pkfaq001.txt
 http://www.planetquake.com/skins/painkeep/pkfaq001.txt
-
-# pk11nown.zip
-http://www.planetquake.com/skins/painkeep/pk11nown.zip
