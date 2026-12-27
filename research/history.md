@@ -16,6 +16,7 @@ Released as:
 * `pksrc.zip`
 * `pkqwb1.zip`
 * `pkfaq001.txt`
+* `pkdemos.zip`
 
 Contents of `pk10.zip`:
 
@@ -40,6 +41,14 @@ Contents of `pk10.zip`:
 -rw-rw-r--  0 0      0          47 28 May  1997 SETUP.LID
 -rw-rw-r--  0 0      0      112582 28 May  1997 SETUP.BMP
 -rw-rw-r--  0 0      0        1078 28 May  1997 PK.ICO
+```
+
+Contents of `pkdemos.zip`:
+
+```text
+-rw-rw-r--  0 0      0      280786 26 May  1997 cut03.dem
+-rw-rw-r--  0 0      0      707403 25 May  1997 cut01.dem
+-rw-rw-r--  0 0      0      492310 26 May  1997 cut02.dem
 ```
 
 ## v1.1
