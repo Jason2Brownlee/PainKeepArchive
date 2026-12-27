@@ -19,14 +19,17 @@ Chronological list of official releases in [bin/](bin/) including date, filename
 Release Date | File | Description
 --- | --- | ---
 19970529 | [pk10.zip](bin/pk10.zip) | PainKeep v1.0
-1997???? | pksrc.zip | PainKeep v1.0 Source
-1997???? | pkqwb1.zip | PainKeep QuakeWorld Beta v1.0
+19970529 | pksrc.zip | PainKeep v1.0 Source
+19970529 | pkqwb1.zip | PainKeep QuakeWorld Beta v1.0
+19970529 | pkfaq001.txt | PainKeep FAQ v001
 19970602 | [pk11full.zip](bin/pk11full.zip)<br>[pk11read.txt](bin/pk11read.txt)  | PainKeep v1.1 Full
-1997???? | pk11src.zip | PainKeep v1.1 Source
 19970602 | [pk11-01.zip](bin/pk11-01.zip)<br>[pk11-02.zip](bin/pk11-02.zip)<br>[pk11-03.zip](bin/pk11-03.zip)<br>[pk11-04.zip](bin/pk11-04.zip)<br>[pk11-05.zip](bin/pk11-05.zip)<br>[pk11-06.zip](bin/pk11-06.zip)<br>[pk11-07.zip](bin/pk11-07.zip)<br>[pk11-08.zip](bin/pk11-08.zip)<br>[pk11-09.zip](bin/pk11-09.zip)<br>[pk11-10.zip](bin/pk11-10.zip)<br>[pk11-11.zip](bin/pk11-11.zip)  | PainKeep v1.1 Split
+19970602 | pk11src.zip | PainKeep v1.1 Source
+19970602 | pkfaq002.txt | PainKeep FAQ v002
 19970811 | [pk111nwn.zip](bin/pk111nwn.zip) | PainKeep v1.11 Full
 19970811 | [pk111up.zip](bin/pk111up.zip) | PainKeep v1.11 Update
 19970811 | [pk111src.zip](bin/pk111src.zip) | PainKeep v1.11 Source
+19970811 | pkfaq003.txt | PainKeep FAQ v003
 
 * **Date Format**: YYYYMMDD for easy sorting.
 * **No Link**: indicates that we could not locate a copy of the file yet.

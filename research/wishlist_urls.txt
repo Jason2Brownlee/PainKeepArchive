@@ -15,3 +15,7 @@ ftp://ftp.stomped.com/pub/redwood/quakec/pkqwb1.zip
 http://bluesnews.com/files/patches/pkqwb1.zip
 http://www.bluesnews.com/files/patches/pkqwb1.zip
 http://www.planetquake.com/skins/painkeep/pkqwb1.zip
+
+# pkfaq001.txt
+http://www.deltix.com/evolve/files/pkfaq001.txt
+http://www.planetquake.com/skins/painkeep/pkfaq001.txt
