@@ -20,6 +20,7 @@ Release Date | File | Description
 --- | --- | ---
 19970529 | [pk10.zip](bin/pk10.zip) | PainKeep v1.0
 1997???? | pksrc.zip | PainKeep v1.0 Source
+1997???? | pkqwb1.zip | PainKeep QuakeWorld Beta v1.0
 19970602 | [pk11full.zip](bin/pk11full.zip)<br>[pk11read.txt](bin/pk11read.txt)  | PainKeep v1.1 Full
 1997???? | pk11src.zip | PainKeep v1.1 Source
 19970602 | [pk11-01.zip](bin/pk11-01.zip)<br>[pk11-02.zip](bin/pk11-02.zip)<br>[pk11-03.zip](bin/pk11-03.zip)<br>[pk11-04.zip](bin/pk11-04.zip)<br>[pk11-05.zip](bin/pk11-05.zip)<br>[pk11-06.zip](bin/pk11-06.zip)<br>[pk11-07.zip](bin/pk11-07.zip)<br>[pk11-08.zip](bin/pk11-08.zip)<br>[pk11-09.zip](bin/pk11-09.zip)<br>[pk11-10.zip](bin/pk11-10.zip)<br>[pk11-11.zip](bin/pk11-11.zip)  | PainKeep v1.1 Split

@@ -3,6 +3,7 @@
 # known
 pksrc.zip
 pk11src.zip
+pkqwb1.zip
 
 # guesses / alternate filenames
 pk1src.zip

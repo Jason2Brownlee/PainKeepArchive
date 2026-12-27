@@ -13,6 +13,8 @@ Reconstructed history of PainKeep.
 Released as:
 
 * `pk10.zip`
+* `pksrc.zip`
+* `pkqwb1.zip`
 
 Contents of `pk10.zip`:
 
@@ -56,6 +58,7 @@ Released as:
 * `pk11-09.zip`
 * `pk11-10.zip`
 * `pk11-11.zip`
+* `pk11src.zip`
 
 Contents of `pk11full.zip`:
 

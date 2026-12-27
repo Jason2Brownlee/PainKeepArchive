@@ -1,2 +1,17 @@
 # Wishlist URLs (known historical locations of wanted files)
 
+# pksrc.zip
+http://www.deltix.com/evolve/files/pksrc.zip
+http://www.planetquake.com/skins/painkeep/pksrc.zip
+
+# pk11src.zip
+http://planetquake.com/skins/painkeep/pk11src.zip
+http://planetquake.gamespy.com/skins/painkeep/pk11src.zip
+http://www.planetquake.com/skins/painkeep/pk11src.zip
+
+# pkqwb1.zip
+ftp://ftp.dataforce.net/pub/Quake/Patches/PAIN/pkqwb1.zip
+ftp://ftp.stomped.com/pub/redwood/quakec/pkqwb1.zip
+http://bluesnews.com/files/patches/pkqwb1.zip
+http://www.bluesnews.com/files/patches/pkqwb1.zip
+http://www.planetquake.com/skins/painkeep/pkqwb1.zip
