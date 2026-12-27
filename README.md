@@ -24,6 +24,7 @@ Release Date | File | Description
 19970529 | pkfaq001.txt | PainKeep FAQ v001
 19970529 | [pkdemos.zip](bin/pkdemos.zip) | PainKeep Deathmatch Demos
 19970529 | [lostdemo.zip](bin/lostdemo.zip) | PainKeep "Lost" Demos
+19970529 | [aliases.txt](bin/aliases.txt) | PainKeep aliases
 19970602 | [pk11full.zip](bin/pk11full.zip)<br>[pk11read.txt](bin/pk11read.txt)  | PainKeep v1.1 Full
 19970602 | [pk11-01.zip](bin/pk11-01.zip)<br>[pk11-02.zip](bin/pk11-02.zip)<br>[pk11-03.zip](bin/pk11-03.zip)<br>[pk11-04.zip](bin/pk11-04.zip)<br>[pk11-05.zip](bin/pk11-05.zip)<br>[pk11-06.zip](bin/pk11-06.zip)<br>[pk11-07.zip](bin/pk11-07.zip)<br>[pk11-08.zip](bin/pk11-08.zip)<br>[pk11-09.zip](bin/pk11-09.zip)<br>[pk11-10.zip](bin/pk11-10.zip)<br>[pk11-11.zip](bin/pk11-11.zip)  | PainKeep v1.1 Multipart
 19970602 | pk11src.zip | PainKeep v1.1 Source

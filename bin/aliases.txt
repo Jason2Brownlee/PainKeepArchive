@@ -1,0 +1,33 @@
+// Painkeep aliases//
+// Just cut and paste these into your AUTOEXEC.CFG file
+//echo Setting up Painkeep aliases
+//
+// This alias will toggle "VoteHub" mode on and off
+//
+
+alias pk_hub            "impulse 200"
+
+//
+// This will toggle all the custom effects on and off//
+
+alias pk_effects        "impulse 253"
+
+//
+// These will display player's current inventory and Deathmatch status
+//
+
+alias pk_inventory      "impulse 38"
+alias pk_statusbar      "impulse 201"
+
+// people might like these easily accessible
+
+bind i "pk_inventory"
+
+// This alias will fire the Harpoon Gun and then return 
+// to the previous weapon
+//
+
+alias +grap "impulse 22; +attack"
+alias -grap "-attack; impulse 69"
+
+bind 9 +grap

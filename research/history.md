@@ -18,6 +18,7 @@ Released as:
 * `pkfaq001.txt`
 * `pkdemos.zip`
 * `lostdemo.zip`
+* `aliases.txt`
 
 Contents of `pk10.zip`:
 
