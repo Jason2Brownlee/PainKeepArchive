@@ -19,6 +19,7 @@ Released as:
 * `pkdemos.zip`
 * `lostdemo.zip`
 * `aliases.txt`
+* `pktex.zip`
 
 Contents of `pk10.zip`:
 
@@ -58,6 +59,12 @@ Contents of `lostdemo.zip`:
 ```text
 -rw-rw-r--  0 0      0      258940 28 May  1997 pkdemo9.dem
 -rw-rw-r--  0 0      0       73246 28 May  1997 pkdemoa.dem
+```
+
+Contents of `pktex.zip`:
+
+```text
+-rw-rw-r--  0 0      0      772948 31 May  1997 painkeep.wad
 ```
 
 ## v1.1
