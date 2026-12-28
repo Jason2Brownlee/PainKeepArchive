@@ -6,7 +6,8 @@ Reconstructed history of PainKeep.
 
 1. [http://www.planetquake.com/skins/painkeep](https://web.archive.org/web/19970607133050/http://www.planetquake.com/skins/painkeep/) (archived)
 2. [http://www.deltix.com/evolve/](https://web.archive.org/web/19981206154645/http://www.deltix.com/evolve/) (archived)
-3. [http://www.teamevolve.com/products/painkeep/](https://web.archive.org/web/20081120183946/http://www.teamevolve.com/products/painkeep/) (archived)
+3. [http://www.planetquake.com/teamevolve/products/painkeep/](https://web.archive.org/web/20030326003027/http://www.planetquake.com/teamevolve/products/painkeep/index.html) (archived)
+4. [http://www.teamevolve.com/products/painkeep/](https://web.archive.org/web/20081120183946/http://www.teamevolve.com/products/painkeep/) (archived)
 
 ## v1.0
 
@@ -149,6 +150,106 @@ drwxrwxr-x  0 0      0           0 25 Jul  1997 MAPS/
 -rw-rw-r--  0 0      0      583044  1 Jul  1997 PROGS.DAT
 -rw-rw-r--  0 0      0      363076  1 Jul  1997 QWPROGS.DAT
 -rw-rw-r--  0 0      0    30184356  1 Jul  1997 PAK0.PAK
+```
+
+Contents of `pk11src.zip`:
+
+```text
+-rw-rw-r--  0 0      0        2598  2 Jul  1997 src/progdefs.h
+-rw-rw-r--  0 0      0        1980 19 Jun  1997 src/zombie2.qc
+-rw-rw-r--  0 0      0       20755 19 Jun  1997 src/zombie.qc
+-rw-rw-r--  0 0      0        3579  1 Apr  1997 src/2dtrain.qc
+-rw-rw-r--  0 0      0       16441 18 Jun  1997 src/triggers.qc
+-rw-rw-r--  0 0      0        7338  1 Apr  1997 src/tarbaby.qc
+-rw-rw-r--  0 0      0        6485 30 Jun  1997 src/subs.qc
+-rw-rw-r--  0 0      0       13160 21 Jun  1997 src/admin.qc
+-rw-rw-r--  0 0      0        8538 19 Jun  1997 src/sound.qc
+-rw-rw-r--  0 0      0       10944  1 Apr  1997 src/soldier.qc
+-rw-rw-r--  0 0      0       13092  1 Apr  1997 src/shambler.qc
+-rw-rw-r--  0 0      0       29780 23 Jun  1997 src/player.qc
+-rw-rw-r--  0 0      0        8057  1 Apr  1997 src/plats.qc
+-rw-rw-r--  0 0      0        9820  1 Apr  1997 src/oldone.qc
+-rw-rw-r--  0 0      0         389  1 Apr  1997 src/meantime.qc
+-rw-rw-r--  0 0      0       36298  7 Jun  1996 src/items.qc
+-rw-rw-r--  0 0      0       15956  1 Jun  1997 src/misc.qc
+-rw-rw-r--  0 0      0        7821 14 Jun  1997 src/pkitems.qc
+-rw-rw-r--  0 0      0        9954  1 Apr  1997 src/knight.qc
+-rw-rw-r--  0 0      0        1919 21 Jun  1997 src/drip.qc
+-rw-rw-r--  0 0      0       17269 19 Apr  1997 src/horn.qc
+-rw-rw-r--  0 0      0       18738  1 Apr  1997 src/hknight.qc
+-rw-rw-r--  0 0      0       24245  9 Jun  1997 src/grap.qc
+-rw-rw-r--  0 0      0        4325 19 Jun  1997 src/splash.qc
+-rw-rw-r--  0 0      0       59900  2 Jul  1997 src/weapons.qc
+-rw-rw-r--  0 0      0        7933  1 Apr  1997 src/fish.qc
+-rw-rw-r--  0 0      0        7617  1 Apr  1997 src/fight.qc
+-rw-rw-r--  0 0      0       11314  1 Apr  1997 src/enforcer.qc
+-rw-rw-r--  0 0      0       17806  1 Apr  1997 src/doors.qc
+-rw-rw-r--  0 0      0        9905  1 Apr  1997 src/dog.qc
+-rw-rw-r--  0 0      0       10267  1 Apr  1997 src/demon.qc
+-rw-rw-r--  0 0      0       24637  2 Jul  1997 src/defs.qc
+-rw-rw-r--  0 0      0         545  1 Apr  1997 src/damskin.qc
+-rw-rw-r--  0 0      0        1454 14 May  1997 src/copb.qc
+-rw-rw-r--  0 0      0        6939  4 May  1997 src/combat.qc
+-rw-rw-r--  0 0      0        3051  1 Apr  1997 src/buttons.qc
+-rw-rw-r--  0 0      0       12796  1 Apr  1997 src/boss.qc
+-rw-rw-r--  0 0      0       13999 30 Jun  1997 src/bolt.qc
+-rw-rw-r--  0 0      0        1776  1 Apr  1997 src/amtest.qc
+-rw-rw-r--  0 0      0         222  8 May  1997 src/ambient.qc
+-rw-rw-r--  0 0      0       15268  1 Apr  1997 src/ai.qc
+-rw-rw-r--  0 0      0        7608  2 Jul  1997 src/motd.qc
+-rw-rw-r--  0 0      0         695  7 Jun  1996 src/progs.src
+-rw-rw-r--  0 0      0       15205  1 Jun  1997 src/world.qc
+-rw-rw-r--  0 0      0       11108  1 Apr  1997 src/wizard.qc
+-rw-rw-r--  0 0      0       12563 14 Jun  1997 src/turret.qc
+-rw-rw-r--  0 0      0        2837 19 Jun  1997 src/sparks.qc
+-rw-rw-r--  0 0      0        8172  1 Apr  1997 src/shalrath.qc
+-rw-rw-r--  0 0      0       47399 24 Jun  1997 src/client.qc
+-rw-rw-r--  0 0      0       15161  1 Apr  1997 src/ogre.qc
+-rw-rw-r--  0 0      0        5152  1 Apr  1997 src/monsters.qc
+-rw-rw-r--  0 0      0        3381 19 Jun  1997 src/light.qc
+-rw-rw-r--  0 0      0        5104 14 Jun  1997 src/gravity.qc
+-rw-rw-r--  0 0      0        1905  1 Apr  1997 src/fallaway.qc
+-rw-rw-r--  0 0      0        4608 18 Jun  1997 src/beartrap.qc
+-rw-rw-r--  0 0      0       21242  2 Jul  1997 src/hub.qc
+-rw-rw-r--  0 0      0        1776  2 Jul  1997 qwsrc/amtest.qc
+-rw-rw-r--  0 0      0        3051  2 Jul  1997 qwsrc/buttons.qc
+-rw-rw-r--  0 0      0       51766  2 Jul  1997 qwsrc/client.qc
+-rw-rw-r--  0 0      0        8027  2 Jul  1997 qwsrc/combat.qc
+-rw-rw-r--  0 0      0       30984  2 Jul  1997 qwsrc/defs.qc
+-rw-rw-r--  0 0      0       18310  2 Jul  1997 qwsrc/doors.qc
+-rw-rw-r--  0 0      0       40414  2 Jul  1997 qwsrc/items.qc
+-rw-rw-r--  0 0      0       17335  2 Jul  1997 qwsrc/misc.qc
+-rw-rw-r--  0 0      0       16329  2 Jul  1997 qwsrc/triggers.qc
+-rw-rw-r--  0 0      0        8105  2 Jul  1997 qwsrc/plats.qc
+-rw-rw-r--  0 0      0       29932  2 Jul  1997 qwsrc/player.qc
+-rw-rw-r--  0 0      0        2464  2 Jul  1997 qwsrc/server.qc
+-rw-rw-r--  0 0      0       13419  2 Jul  1997 qwsrc/world.qc
+-rw-rw-r--  0 0      0        5933  2 Jul  1997 qwsrc/subs.qc
+-rw-rw-r--  0 0      0        7694  2 Jul  1997 qwsrc/motd.qc
+-rw-rw-r--  0 0      0       60083  2 Jul  1997 qwsrc/weapons.qc
+-rw-rw-r--  0 0      0       24284  2 Jul  1997 qwsrc/grap.qc
+-rw-rw-r--  0 0      0         528  7 Jun  1996 qwsrc/progs.src
+-rw-rw-r--  0 0      0        2541  2 Jul  1997 qwsrc/progdefs.h
+-rw-rw-r--  0 0      0        7793  2 Jul  1997 qwsrc/pkitems.qc
+-rw-rw-r--  0 0      0         978  2 Jul  1997 qwsrc/compat.qc
+-rw-rw-r--  0 0      0       17283  2 Jul  1997 qwsrc/horn.qc
+-rw-rw-r--  0 0      0       14167  2 Jul  1997 qwsrc/bolt.qc
+-rw-rw-r--  0 0      0       21378  2 Jul  1997 qwsrc/hub.qc
+-rw-rw-r--  0 0      0       12678  2 Jul  1997 qwsrc/turret.qc
+-rw-rw-r--  0 0      0        4334  2 Jul  1997 qwsrc/splash.qc
+-rw-rw-r--  0 0      0         490  2 Jul  1997 qwsrc/ai.qc
+-rw-rw-r--  0 0      0        4608  2 Jul  1997 qwsrc/beartrap.qc
+-rw-rw-r--  0 0      0        1454  2 Jul  1997 qwsrc/copb.qc
+-rw-rw-r--  0 0      0        3048  2 Jul  1997 qwsrc/sparks.qc
+-rw-rw-r--  0 0      0         389  2 Jul  1997 qwsrc/meantime.qc
+-rw-rw-r--  0 0      0        8657  2 Jul  1997 qwsrc/sound.qc
+-rw-rw-r--  0 0      0        5104  2 Jul  1997 qwsrc/gravity.qc
+-rw-rw-r--  0 0      0        1934  2 Jul  1997 qwsrc/drip.qc
+-rw-rw-r--  0 0      0        3579  2 Jul  1997 qwsrc/2dtrain.qc
+-rw-rw-r--  0 0      0         222  2 Jul  1997 qwsrc/ambient.qc
+-rw-rw-r--  0 0      0        3398  2 Jul  1997 qwsrc/light.qc
+-rw-rw-r--  0 0      0        2010  2 Jul  1997 qwsrc/zombie2.qc
+-rw-rw-r--  0 0      0       14472  2 Jul  1997 qwsrc/admin.qc
 ```
 
 ## v1.11

@@ -2,7 +2,6 @@
 
 # known
 pksrc.zip
-pk11src.zip
 pkqwb1.zip
 pkfaq001.txt
 
