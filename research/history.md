@@ -396,9 +396,9 @@ Contents of `pk111src.zip`:
 
 ## References
 
-* https://www.frag-net.com/mod_quake_painkeep.html
 * https://www.quaddicted.com/files/idgames2/planetquake/painkeep/
 * https://www.quaddicted.com/files/mirrors/ftp.planetquake.com/painkeep/
 * https://www.quaddicted.com/files/idgames2/partial_conversions/painkeep/
 * https://www.moddb.com/mods/painkeep-source-update
-
+* https://www.frag-net.com/mod_quake_painkeep.html
+* https://archive.org/details/painkeep
