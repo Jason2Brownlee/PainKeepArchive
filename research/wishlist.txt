@@ -4,6 +4,7 @@
 pksrc.zip
 pkqwb1.zip
 pkfaq001.txt
+pk11nown.zip
 
 # guesses / alternate filenames
 pk1src.zip
